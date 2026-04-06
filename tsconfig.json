@@ -1,0 +1,9 @@
+{
+  "extends": "@react-native/typescript-config/react-native.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "lib",
+    "declarationDir": "lib"
+  },
+  "include": ["src"]
+}

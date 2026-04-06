@@ -1,0 +1,34 @@
+{
+  "name": "@ismnoiet/react-native-qrcode-scanner",
+  "version": "1.0.0",
+  "description": "Native iOS QR code scanner for React Native with SwiftUI Dynamic Island animation, fully configurable scan line, border, and camera viewport.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "src",
+    "ios",
+    "react-native-qrcode-scanner.podspec"
+  ],
+  "keywords": [
+    "react-native",
+    "ios",
+    "qr-code",
+    "qrcode",
+    "qr",
+    "code",
+    "scanner",
+    "swiftui",
+    "camera"
+  ],
+  "author": "ismnoiet",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.73.0"
+  },
+  "devDependencies": {
+    "@react-native/babel-preset": "0.83.1",
+    "@react-native/typescript-config": "0.83.1",
+    "typescript": "^5.8.3"
+  }
+}
